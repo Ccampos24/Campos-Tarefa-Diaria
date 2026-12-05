@@ -1,5 +1,7 @@
 # Campos Tarefa Diaria — Criado por Campos Tecnologia
 
+No ZIP a todo arquivo do backend ao frontend
+
 Sistema de gestão diária de tarefas, prioridades e entregas em **Node.js (Express)** e **Angular**, com identidade visual da **Campos Tecnologia** (fundo escuro com destaques em ciano), assinatura **Criado por Campos Tecnologia** e logo em `frontend/src/assets/logo-campos.svg`.
 
 ## Como Rodar
