@@ -21,3 +21,5 @@ docker compose up --build
 ## Endereços
 - **Frontend:** `http://localhost:4200`
 - **Backend:** `http://localhost:3000`
+
+Publicado no link: https://campostarefadiaria.campostecnologiaenlinea.workers.dev
